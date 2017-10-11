@@ -1,5 +1,5 @@
 # Terminology Definitions
-
+Users: A user is a person who uses our application to keep track of their habits. Users generally use a system or a software product without the technical expertise required to fully understand it. Power users use advanced features of programs, though they are not necessarily capable of computer programming and system administration. [[Reference|https://en.wikipedia.org/wiki/User_(computing)]]
 
 
 # Competitive Products
