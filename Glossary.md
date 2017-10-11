@@ -14,3 +14,6 @@ Users: A user is a person who uses our application to keep track of their habits
 # License
 
 https://github.com/CMPUT301F17T16/HabitTracker2017/blob/master/LICENSE
+
+
+## [Return Home](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki)
