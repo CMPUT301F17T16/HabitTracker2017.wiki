@@ -4,8 +4,7 @@
 * **Habit Event**: Any time a user succeeds in completing an activity that contributes to a habit, a 'habit event' is created. Habit events have a comment on the completion of the task, can have a picture assosiated with it, and may have a geographic location for where the current Habit event occurs.
 * **Following**: Following is a term used to describe when one user is allowed to view the Habits and most resent habit events of another user.
 * **Follower**: A follower is a user who is following another user. A user will be able to accept followers based on request and will be able to see these followers and filter their habit events in a list.
-* --things to be added--
-* **Map**:
+* **Map**: A visual representation of the geographical location of where habit events are completed.  
 
 
 # Competitive Products
