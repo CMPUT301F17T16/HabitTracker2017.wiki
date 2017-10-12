@@ -1,5 +1,5 @@
-## Project Part 4 Submission ()
-* Use case to be completed (see requirements):  
+## Project Part 4 Submission
+* Use cases to be completed (see requirements):  
    * 1
    * 2
    * 3
@@ -11,7 +11,7 @@
 * completed use cases:
    
 ## Project Part 5 Submission
-* Use case to be completed (see requirements):
+* Use cases to be completed (see requirements):
    * 4
    * 9
    * 10
