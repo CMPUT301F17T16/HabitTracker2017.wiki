@@ -3,7 +3,7 @@ Welcome to the HabitTracker2017 wiki!
 HabitTracker2017 is an android application which allows the users to create and track new habits, and follow others to see their habits, and activities. 
 
 ### Requirements Specification
-* [**Use Cases**]()
+* [**Use Cases**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases)
 * [**Requirements and Specifications**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Requirements-and-Specifications)
 
 ### User Interface Mockup and Storyboard
