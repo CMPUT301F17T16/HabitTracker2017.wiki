@@ -142,7 +142,7 @@
 | Precondition | There are habits that need to be completed today|
 | Post condition | Show list of Today's habits|
 
-| Flow:|
+| Flow:||
 |---|---|
 | 1. | User clicks the todays habit tab|
 | 2. | System displays list of habits that need to be completed today|
