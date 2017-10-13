@@ -39,7 +39,7 @@
 6.1 System does not display the habit in list and deletes all data in that habit
 
 # Use Case 3
-### Name: viewHabit
+### Name: viewHabitsList
 ### Actors: User(primary)
 ### Goal: User sees the list of all habits they have created
 ### Triggers: User clicks the manage habit tab
