@@ -1,6 +1,6 @@
 ## Project Part 4 Submission
 * Use cases to be completed (see Use Cases):  
-   * [1](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-1) (Create habit object)
+   * [1](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-1) (Create habit)
    * [2](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-2) (View one habit's detail)
    * [3](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-3) (View all habits in a list format)
    * [5](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-5) (View habit event)
