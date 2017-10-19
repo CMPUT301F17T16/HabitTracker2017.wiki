@@ -4,7 +4,7 @@
    * [2](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-2) (View one habit's detail)
    * [3](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-3) (View all habits in a list format)
    * [5](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-5) (View habit event)
-   * [6](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-6) (View habit history
+   * [6](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-6) (View habit history)
    * [7](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-7) (View today's habits)
    * [8](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases#use-case-8) (Create habit event)
 
