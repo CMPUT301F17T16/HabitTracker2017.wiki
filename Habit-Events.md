@@ -19,12 +19,12 @@
 | 8. | User edits the details of the habit event |
 | 9. | System shows the changes in list of My History |
 | **Exceptions**| |
-| 5. | No image to display |   
-| 5.1 | Image field is left empty and other details takes up that space|
-| 7. | No location to display   |
-| 7.1 | Location field left empty and other details take up the space|
-| 8. | User chooses to delete the habit event|
-| 8.1 | System does not display the habit in list and deletes all data in that event|
+| 5.1 | No image to display |   
+| 5.1.1 | Image field is left empty and other details takes up that space|
+| 7.1 | No location to display   |
+| 7.1.1 | Location field left empty and other details take up the space|
+| 8.1 | User chooses to delete the habit event|
+| 8.1.1 | System does not display the habit in list and deletes all data in that event|
 
 ## Use Case 8
 | User Stories Addressed |US 02.01.01, US 02.02.01, US 02.03.01, US 02.07.01|
@@ -44,12 +44,12 @@
 | 6. | User posts the event|
 | 7. | System removes habit from todays habits and adds habit event to habit history|
 | **Exceptions** | |
-| 3. | User leaves picture field empty |
-| 3.1 | System leaves that field empty and displays no image|
-| 3. | User adds a picture greater than 65536 bytes |
-| 3.2| System displays picture size exceeds allowed storage size|
-| 5.  | User leaves comment field empty |
-| 5.1 | System does not complete posting and prompts user to input a comment|
-| 5. | User comments more than 20 characters|
-| 5.2 | System restrict user input beyond allowed length|
+| 3.1 | User leaves picture field empty |
+| 3.1.1 | System leaves that field empty and displays no image|
+| 3.2 | User adds a picture greater than 65536 bytes |
+| 3.2.1| System displays picture size exceeds allowed storage size|
+| 5.1  | User leaves comment field empty |
+| 5.1.1 | System does not complete posting and prompts user to input a comment|
+| 5.2 | User comments more than 20 characters|
+| 5.2.1 | System restrict user input beyond allowed length|
 
