@@ -3,13 +3,13 @@
 |---|---|
 | Actors | User(primary)|
 | Goal | User creates a new Habit they want to keep track of|
-| Triggers | User clicks the floating action button to create|
+| Triggers | User selects the floating action button to create|
 |Precondition | User knows the details of the habit they want to create
 |Post condition | Habit is saved and is listed in manage habits (and today's habit if it starts today) Name, start date mandatory|
 
 |Flow:||
 |---|---|
-| 1. | User clicks the floating action button to create a habit|
+| 1. | User selects the floating action button to create a habit|
 | 2. | User inputs name of habit|
 | 3. | User inputs start date|
 | 4. | User inputs schedule|
@@ -28,13 +28,13 @@
 |---|---|
 | Actors | User(primary)|
 | Goal | User checks the status and information of their habit|
-| Triggers | User clicks the habit from manage habits list|
+| Triggers | User selects the habit from manage habits list|
 | Precondition | Habit already exists|
 | Post condition | Any changes to the habit are saved. If habit is deleted then the habit is removed from the list|
 
 | Flow: | |
 |---|---|
-| 1. | User clicks the habit from the list in manage habits|
+| 1. | User selects the habit from the list in manage habits|
 | 2. | Popup of habit details over the list in manage habits|
 | 3. | User makes a change to name, schedule or reason|
 | 4. | User selects delete|
@@ -53,13 +53,13 @@
 |---|---|
 | Actors | User(primary)|
 | Goal | User sees the list of all habits they have created|
-| Triggers | User clicks the manage habit tab|
+| Triggers | User selects the manage habit tab|
 | Precondition | There are habits|
 | Post condition | N/A|
 
 | Flow:||
 |---|---|
-| 1. | User clicks the manage habit tab|
+| 1. | User selects the manage habit tab|
 | 2. | List of habits shows up|
 
 | Exceptions||
@@ -92,13 +92,13 @@
 |---|---|
 | Actors | User(primary)|
 | Goal | User checks the status and information of a habit that has passed|
-| Triggers | User clicks the habit from the habit history list|
+| Triggers | User selects the habit from the habit history list|
 | Precondition | Habit already exists and has passed completed or uncompleted|
 | Post condition | Habit is no longer displayed if deleted|
 
 | Flow: ||
 |---|---|
-| 1. | User clicks the habit from the list in habit history|
+| 1. | User selects the habit from the list in habit history|
 | 2. | System shows habit name|
 | 3. | System shows date completed|
 | 4. | System shows whether the habit was completed or incompleted|
@@ -119,13 +119,13 @@
 |---|---|
 | Actors | User(primary) |
 | Goal | System shows list of habits that have passed |
-| Triggers | User clicks the the habit history tab|
+| Triggers | User selects the the habit history tab|
 | Precondition | Habit already exists and has passed|
 | Post condition | Show list of Habit History|
 
 | Flow: ||
 |---|---|
-| 1. | User clicks the habit history tab |
+| 1. | User selects the habit history tab |
 | 2. | System displays list of habit events with details name, date completed and completed or not |
 
 | Exceptions| |
@@ -138,13 +138,13 @@
 |---|---|
 | Actors | User(primary)|
 | Goal | User checks the habits that they have to complete today|
-| Triggers | User clicks the today's habit tab|
+| Triggers | User selects the today's habit tab|
 | Precondition | There are habits that need to be completed today|
 | Post condition | Show list of Today's habits|
 
 | Flow:||
 |---|---|
-| 1. | User clicks the todays habit tab|
+| 1. | User selects the today's habit tab|
 | 2. | System displays list of habits that need to be completed today|
 | 3. | User selects a habit and goes into completeHabit|
 
@@ -158,13 +158,13 @@
 |---|---|
 | Actors | User(primary)|
 | Goal | User checks information of the habit and completes it|
-| Triggers | User clicks the habit from today's habits list|
+| Triggers | User selects the habit from today's habits list|
 | Precondition | Habit already exists and is scheduled for today|
 | Post condition | If habit is completed it is deleted from today's habits and moved to habit events|
 
 | Flow:| |
 |---|---|
-| 1. | User clicks the habit from the list in todays habits|
+| 1. | User selects the habit from the list in today's habits|
 | 2. | System shows name of event|
 | 3. | User adds a picture to the event|
 | 4. | User includes or doesn’t location of event|
@@ -184,13 +184,13 @@
 |---|---|
 | Actors | User(primary) | 
 | Goal | User checks habits and habit events of friends |
-| Triggers | User clicks the friends activity tab |
+| Triggers | User selects the friends activity tab |
 | Precondition | User has friends and those friends have habits|
 | Post condition | Shows list of friends and habits|
 
 | Flow: | |
 |---|---|
-| 1. | User clicks the friends activity tab|
+| 1. | User selects the friends activity tab|
 | 2. | System lists friends|
 | 3. | System lists habits of these friends under their name|
 
@@ -206,13 +206,13 @@
 |---|---|
 | Actors | User(primary)|
 | Goal | User adds and rejects friends |
-| Triggers | User clicks the manage friends tab|
+| Triggers | User selects the manage friends tab|
 | Precondition | User knows the usernames of friends he wants to add|
 | Post condition | Any friends added get put into friends activity to display habits|
 
 | Flow:| |
 |---|---|
-| 1. | User clicks manage friends tab|
+| 1. | User selects manage friends tab|
 | 2. | System shows usernames of other users that want to add this User|
 | 3. | User accepts or rejects the request to see his habit|
 | 4. | User adds a friend using username|
@@ -230,13 +230,13 @@
 |---|---|
 | Actors | User(primary)|
 | Goal | User checks map to see locations of habits from him and friends|
-| Triggers | User clicks map|
+| Triggers | User selects map|
 | Precondition | There are past habits from him and/or friends|
 | Post condition | Display map and locations of habits|
 
 | Flow: | |
 |---|---|
-| 1. | User clicks map icon|
+| 1. | User selects map icon|
 | 2. | System shows map centered on your location|
 | 3. | System shows pins of your completed habits|
 | 4. | System shows pins of your friends completed habits| 
