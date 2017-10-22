@@ -27,7 +27,7 @@
 | 8.1 | System does not display the habit in list and deletes all data in that event|
 
 ## Use Case 8
-| User Stories Addressed |US 02.01.01, US 02.02.01, US 02.03.01|
+| User Stories Addressed |US 02.01.01, US 02.02.01, US 02.03.01, US 02.07.01|
 |---|---|
 | **Name** | completeHabitEvent|
 | **Actors** | User(primary)|
@@ -46,6 +46,8 @@
 | **Exceptions** | |
 | 3. | User leaves picture field empty |
 | 3.1 | System leaves that field empty and displays no image|
+| 3. | User adds a picture greater than 65536 bytes |
+| 3.2| System displays picture size exceeds allowed storage size|
 | 5.  | User leaves comment field empty |
 | 5.1 | System does not complete posting and prompts user to input a comment|
 | 5. | User comments more than 20 characters|
