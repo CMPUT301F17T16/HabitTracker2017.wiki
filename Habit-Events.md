@@ -1,4 +1,31 @@
 # Habit Events
+## Use Case 5
+| User Stories Addressed |US 02.04.01, US 02.05.01, US 02.06.01|
+|---|---|
+| **Name** | viewHabitEvent |
+| **Actors** | User(primary)|
+| **Goal** | User checks the status and information of a habit that has passed|
+| **Triggers** | User selects the habit from the habit history list|
+| **Precondition** | Habit already exists and has passed completed or uncompleted|
+| **Post condition** | Habit is no longer displayed if deleted|
+| **Flow:** ||
+| 1. | User selects the habit from the list in habit history|
+| 2. | System shows habit name|
+| 3. | System shows date completed|
+| 4. | System shows whether the habit was completed or incompleted|
+| 5. | System shows image attached to that event|
+| 6. | System shows comments on the event|
+| 7. | System shows location of the habit |
+| 8. | User edits the details of the habit event |
+| 9. | System shows the changes in list of My History |
+| **Exceptions**| |
+| 5. | No image to display |   
+| 5.1 | Image field is left empty and other details takes up that space|
+| 7. | No location to display   |
+| 7.1 | Location field left empty and other details take up the space|
+| 8. | User chooses to delete the habit event|
+| 8.1 | System does not display the habit in list and deletes all data in that event|
+
 ## Use Case 8
 | User Stories Addressed |US 02.01.01, US 02.02.01, US 02.03.01|
 |---|---|
@@ -24,29 +51,3 @@
 | 5. | User comments more than 20 characters|
 | 5.2 | System restrict user input beyond allowed length|
 
-## Use Case 5
-| User Stories Addressed |US 02.04.01|
-|---|---|
-| **Name** | viewHabitEvent |
-| **Actors** | User(primary)|
-| **Goal** | User checks the status and information of a habit that has passed|
-| **Triggers** | User selects the habit from the habit history list|
-| **Precondition** | Habit already exists and has passed completed or uncompleted|
-| **Post condition** | Habit is no longer displayed if deleted|
-| **Flow:** ||
-| 1. | User selects the habit from the list in habit history|
-| 2. | System shows habit name|
-| 3. | System shows date completed|
-| 4. | System shows whether the habit was completed or incompleted|
-| 5. | System shows image attached to that event|
-| 6. | System shows comments on the event|
-| 7. | System shows location of the habit |
-| 8. | User edits the details of the habit event |
-| 9. | System shows the changes in list of My History |
-| **Exceptions**| |
-| 5. | No image to display |   
-| 5.1 | Image field is left empty and other details takes up that space|
-| 7. | No location to display   |
-| 7.1 | Location field left empty and other details take up the space|
-| 8. | User chooses to delete the habit event|
-| 8.1 | System does not display the habit in list and deletes all data in that event|
