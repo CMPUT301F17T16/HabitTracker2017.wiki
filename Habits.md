@@ -17,13 +17,13 @@
 | 6. | User selects Create and the information is saved|
 | 7. | System shows habit in lists of manage habits and if needed today’s habits|
 |**Exceptions**||
-| 2. | User inputs habit name longer than 20 characters|
-| 2.1 | System restricts user input beyond 20 characters|
-| 5. | User inputs habit reason longer than 30 characters|
-| 5.1 |  System restricts user input beyond 30 characters|
-| 6. | User leaves name, start date, schedule, reason empty|
-| 6.1 | System does not create the habit and displays an error message|
-| 6.2 | System returns to 2|
+| 2.1 | User inputs habit name longer than 20 characters|
+| 2.1.1 | System restricts user input beyond 20 characters|
+| 5.1 | User inputs habit reason longer than 30 characters|
+| 5.1.1 |  System restricts user input beyond 30 characters|
+| 6.1 | User leaves name, start date, schedule, reason empty|
+| 6.1.1 | System does not create the habit and displays an error message|
+| 6.1.2 | System returns to 2|
 
 ## Use Case 2
 | User Stories Addressed |US 01.03.01, US 01.04.01, US 01.05.01, US 01.08.01|
@@ -42,12 +42,14 @@
 | 5. | User backs out and any changes are made|
 | 6. | System shows habit in lists of manage habits|
 | **Exceptions** | |
-| 3.  | User leaves a field empty|
-| 3.1 | User can not back out and field is highlighted red |
-| 3.2  | User edit habit name and input more than 20 characters or User edit habit reason and input more than 30 characters|
+| 3.1  | User leaves a field empty|
+| 3.1.1 | User can not back out and field is highlighted red |
+| 3.2  | User edit habit name and input more than 20 characters |
 | 3.2.1  |System restrict user input beyond allowed length|
-| 6.  | User selects delete in view   |
-| 6.1 | System does not display the habit in list and deletes all data in that habit|
+| 3.3  |User edit habit reason and input more than 30 characters|
+| 3.3.1  |System restrict user input beyond allowed length|
+| 6.1  | User selects delete in view   |
+| 6.1.1 | System does not display the habit in list and deletes all data in that habit|
 
 ## Use Case 7
 | User Stories Addressed |US 01.07.01|
@@ -63,6 +65,6 @@
 | 2. | System displays list of habits that need to be completed today|
 | 3. | User selects a habit and goes into completeHabit|
 |**Exceptions**| |
-| 2. | No habits to display|   
-| 2.1 | System displays an empty list and light text “no more habits to complete today” |
+| 2.1 | No habits to display|   
+| 2.1.1 | System displays an empty list and light text “no more habits to complete today” |
 
