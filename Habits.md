@@ -1,6 +1,6 @@
 # Habits
 ## Use Case 1
-| User Stories Addressed |US 01.01.01, US 01.02.01|
+| User Stories Addressed |US 01.01.01, US 01.02.01, US 01.06.01|
 |---|---|
 | **Use Case Name**| createHabit |
 |**Actors** | User(primary)|
@@ -26,22 +26,43 @@
 | 6.2 | System returns to 2|
 
 ## Use Case 2
-| User Stories Addressed |US 01.03.01, US 01.04.01, US 01.05.01|
+| User Stories Addressed |US 01.03.01, US 01.04.01, US 01.05.01, US 01.08.01|
 |---|---|
-| Actors | User(primary)|
-| Goal | User checks the status and information of their habit|
-| Triggers | User selects the habit from manage habits list|
-| Precondition | Habit already exists|
-| Post condition | Any changes to the habit are saved. If habit is deleted then the habit is removed from the list|
-| Flow: | |
+| **Use Case Name**|viewHabit|
+| **Actors**| User(primary)|
+| **Goal** | User checks the status and information of their habit|
+| **Triggers** | User selects the habit from manage habits list|
+| **Precondition** | Habit already exists|
+| **Post condition** | Any changes to the habit are saved. If habit is deleted then the habit is removed from the list|
+| **Flow:** | |
 | 1. | User selects the habit from the list in manage habits|
 | 2. | Popup of habit details over the list in manage habits|
 | 3. | User makes a change to name, schedule or reason|
 | 4. | User selects delete|
 | 5. | User backs out and any changes are made|
 | 6. | System shows habit in lists of manage habits|
-| Exceptions | |
+| **Exceptions** | |
 | 3.  | User leaves a field empty|
 | 3.1 | User can not back out and field is highlighted red |
+| 3.2  | User edit habit name and input more than 20 characters or User edit habit reason and input more than 30 characters|
+| 3.2.1  |System restrict user input beyond allowed length|
 | 6.  | User selects delete in view   |
 | 6.1 | System does not display the habit in list and deletes all data in that habit|
+
+## Use Case 7
+| User Stories Addressed |US 01.07.01|
+|---|---|
+| **Use Case Name**| viewTodaysHabits|
+| **Actors** | User(primary)|
+| **Goal** | User checks the habits that they have to complete today|
+| **Triggers** | User selects the today's habit tab|
+| **Precondition** | There are habits that need to be completed today|
+| **Post condition** | Show list of Today's habits|
+| **Flow:**||
+| 1. | User selects the today's habit tab|
+| 2. | System displays list of habits that need to be completed today|
+| 3. | User selects a habit and goes into completeHabit|
+|**Exceptions**| |
+| 2. | No habits to display|   
+| 2.1 | System displays an empty list and light text “no more habits to complete today” |
+
