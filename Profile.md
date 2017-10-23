@@ -7,9 +7,10 @@
 | **Precondition**|User has not logged in to the app|
 | **Post condition**|Logged in to the app with an unique user ID|
 | **Flow:**||
-| 1.|User selects register option|
-| 2.|User selects an unique user ID|
-| 3.|System shows whether or not the ID is taken|
-| 4.|User logged into the app with|
+| 1.|User submits an user ID|
+| 2.|System shows whether or not the ID is taken|
+| 3.|User logged into the app with unique user ID|
 | **Exceptions**||
+| 3.1|User unable to login to the app|
+| 3.1.1|System shows wrong user ID and prompts user to try again|
 | **User Story Addressed**|US 03.01.01|
