@@ -57,6 +57,20 @@
 || US 01.05.01| 
 ||US 01.08.01|
 
+## Use Case 3
+| Name | viewHabitsList|
+|---|---|
+| Actors | User(primary)|
+| Goal | User sees the list of all habits they have created|
+| Triggers | User selects the manage habit tab|
+| Precondition | There are habits|
+| Post condition | N/A|
+| Flow:||
+| 1. | User selects the manage habit tab|
+| 2. | List of habits shows up|
+| Exceptions||
+| 2.| No habits to show |  
+| 2.1 | System shows an empty screen with light text no habits to show|
 
 ## Use Case 7
 | **Use Case Name**| viewTodaysHabits|
