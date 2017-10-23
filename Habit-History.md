@@ -1,8 +1,7 @@
 # Habit History
 ## Use Case 4
-|User Stories addressed|US 04.03.01|
+| Name | searchMyHistory|
 |---|---|
-| **Name** | searchMyHistory|
 | **Actors** | User(primary)|
 | **Goal** | User looks up a habit they did in the past|
 | **Triggers** | User selects search bar in habit history|
@@ -15,11 +14,11 @@
 | **Exceptions** ||
 | 2.1 | User leaves search field empty |
 | 2.1.1 | System errors and asks for search terms |
+| **User Stories addressed**|US 04.03.01|
 
 ## Use Case 6
-|User Stories addressed|US 04.01.01|
+| Name | viewHabitHistory |
 |---|---|
-| **Name** | viewHabitHistory |
 | **Actors** | User(primary) |
 | **Goal** | System shows list of habits that have passed |
 | **Triggers** | User selects the the habit history tab|
@@ -31,11 +30,11 @@
 | **Exceptions**| |
 | 2.1 | No habits to display |
 | 2.1.1 | System shows an empty screen with light text “no habit events to display” |
+| **User Stories addressed**|US 04.01.01|
 
 ## Use Case 12
-|User Stories addressed|US 04.02.01|
+| Name |FilterHabitType|
 |---|---|
-| **Name** |FilterHabitType|
 | **Actors** | User(primary) |
 | **Goal** |Filter habit history list to show a particular type of habit|
 | **Triggers** |User selects search bar in habit history|
@@ -48,4 +47,5 @@
 | **Exceptions**| |
 | 2.1 | User did not choose any filter options|
 | 2.1.1 |System shows error message and prompts user to do some action|
+| **User Stories addressed**|US 04.02.01|
 
