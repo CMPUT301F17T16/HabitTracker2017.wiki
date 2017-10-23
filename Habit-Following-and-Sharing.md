@@ -1,5 +1,4 @@
 # Habit Following and Sharing
-# Use Case 9
 | Use Case Name | viewFriendsActivity |
 |---|---|
 | **Actors** | User(primary) | 
@@ -19,7 +18,8 @@
 | **User stories addressed**|US 05.01.01|
 || US 05.03.01|
 
-# Use Case 10
+***
+
 | Name | manageFriends |
 |---|---|
 | **Actors** | User(primary)|
