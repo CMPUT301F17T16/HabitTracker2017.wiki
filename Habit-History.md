@@ -1,5 +1,5 @@
 # Habit History
-| Name | searchMyHistory|
+| Use Case Name | searchMyHistory|
 |---|---|
 | **Actors** | User(primary)|
 | **Goal** | User looks up a habit they did in the past|
@@ -17,7 +17,7 @@
 
 ***
 
-| Name | viewHabitHistory |
+| Use Case Name | viewHabitHistory |
 |---|---|
 | **Actors** | User(primary) |
 | **Goal** | System shows list of habits that have passed |
@@ -34,7 +34,7 @@
 
 ***
 
-| Name |FilterHabitType|
+| Use Case Name |FilterHabitType|
 |---|---|
 | **Actors** | User(primary) |
 | **Goal** |Filter habit history list to show a particular type of habit|
