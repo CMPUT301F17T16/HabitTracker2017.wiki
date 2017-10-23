@@ -31,7 +31,6 @@ US 06.01.01 (As a participant, I want to optionally attach my current location t
 | **Precondition** | There are past habits from user's followee|
 | **Post condition** | Display map and locations of habits|
 | **Flow:** | |
-
 | 1. | User selects map icon in other's activity|
 | 2. |System shows pins of followee's recent habits events on map|
 | 3.|System highlights followee's habit events that is within 5km of user's current location|
