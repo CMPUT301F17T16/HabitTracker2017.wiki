@@ -9,6 +9,7 @@ HabitTracker2017 is an android application which allows the users to create and 
     * [**Profile**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Profile)
     * [**Habit History**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Habit-History)
     * [**Habit Following and Sharing**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Habit-Following-and-Sharing)
+    * [**Geolocation and Maps**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Geolocation-and-Maps)
 * [**Requirements and Specifications**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Requirements-and-Specifications)
 
 ### User Interface Mockup and Storyboard
