@@ -6,3 +6,5 @@
 * [**Geolocation and Maps**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Geolocation-and-Maps)
 * [**Offline Behavior**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Offline-Behavior)
 
+[Habits2](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases/Habits2)
+
