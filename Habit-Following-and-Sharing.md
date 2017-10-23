@@ -12,10 +12,10 @@
 | 2. | System lists friends|
 | 3. | System lists habits of these friends under their name|
 | **Exceptions** | |
-| 2. | User has no friends  |
-| 2.1 | System shows an empty screen, light text “no friends to show activity of”|
-| 3. | Users friends have no habits   |
-| 3.1 | System shows list of friends but habits field under friends are empty, light text “no habits to show”|
+| 2.1 | User has no friends  |
+| 2.1.1 | System shows an empty screen, light text “no friends to show activity of”|
+| 3.1 | Users friends have no habits   |
+| 3.1.1 | System shows list of friends but habits field under friends are empty, light text “no habits to show”|
 | **User stories addressed**|US 05.01.01, US 05.03.01|
 
 # Use Case 10
@@ -33,8 +33,8 @@
 | 4. | User adds a friend using username|
 | 5. | System adds friends to friends activity list|
 | **Exceptions**||
-| 2. | No users want to add this user |
-| 2.1 | System shows empty list, light text “no friend requests” |
-| 4. | User leaves username blank|
-| 4.1 | System does not search up any user and adds no one.Displays text “to add user, input a username”|
+| 2.1 | No users want to add this user |
+| 2.1.1 | System shows empty list, light text “no friend requests” |
+| 4.1 | User leaves username blank|
+| 4.1.1 | System does not search up any user and adds no one.Displays text “to add user, input a username”|
 | **User stories addressed**|US 05.02.01|
