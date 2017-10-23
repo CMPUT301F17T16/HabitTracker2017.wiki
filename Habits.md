@@ -1,5 +1,4 @@
 # Habits
-## Use Case 1
 | Use Case Name| createHabit |
 |---|---|
 |**Actors** | User(primary)|
@@ -27,8 +26,8 @@
 || US 01.02.01|
 || US 01.06.01|
 
+***
 
-## Use Case 2
 | Use Case Name|viewHabit|
 |---|---|
 | **Actors**| User(primary)|
@@ -57,8 +56,9 @@
 || US 01.05.01| 
 ||US 01.08.01|
 
-## Use Case 3
-| Name | viewHabitsList|
+***
+
+| Use Case Name | viewHabitsList|
 |---|---|
 | Actors | User(primary)|
 | Goal | User sees the list of all habits they have created|
@@ -72,8 +72,9 @@
 | 2.| No habits to show |  
 | 2.1 | System shows an empty screen with light text no habits to show|
 
-## Use Case 7
-| **Use Case Name**| viewTodaysHabits|
+***
+
+| Use Case Name| viewTodaysHabits|
 |---|---|
 | **Actors** | User(primary)|
 | **Goal** | User checks the habits that they have to complete today|
