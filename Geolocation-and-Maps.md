@@ -1,6 +1,8 @@
 # Geolocation and Maps
-US 06.01.01 (As a participant, I want to optionally attach my current location to a habit event.) please refer to [completeHabitEvent](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Habit-Events)
-## Use Case 11
+> US 06.01.01 (As a participant, I want to optionally attach my current location to a habit event.) please refer to [completeHabitEvent](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Habit-Events)
+
+***
+
 |Name |MyHabitEventMap|
 |---|---|
 | **Actors** | User(primary)|
@@ -22,6 +24,8 @@ US 06.01.01 (As a participant, I want to optionally attach my current location t
 | 2.2.1|System shows only the map centered to you without any pins|
 | **User stories addressed**|US 06.02.01|
 | |US 06.04.01|
+
+***
 
 |Name |FolloweeHabitEventMap|
 |---|---|
