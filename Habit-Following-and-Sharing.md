@@ -20,7 +20,7 @@
 
 ***
 
-| Name | manageFriends |
+| Use Case Name | manageFriends |
 |---|---|
 | **Actors** | User(primary)|
 | **Goal** | User adds and rejects friends |
