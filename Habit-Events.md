@@ -1,5 +1,4 @@
 # Habit Events
-## Use Case 5
 | Name | viewHabitEvent |
 |---|---|
 | **Actors** | User(primary)|
@@ -28,8 +27,8 @@
 || US 02.05.01|
 || US 02.06.01|
 
+***
 
-## Use Case 8
 | Name | completeHabitEvent|
 |---|---|
 | **Actors** | User(primary)|
