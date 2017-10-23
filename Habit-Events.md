@@ -1,5 +1,5 @@
 # Habit Events
-| Name | viewHabitEvent |
+| Use Case Name | viewHabitEvent |
 |---|---|
 | **Actors** | User(primary)|
 | **Goal** | User checks the status and information of a habit that has passed|
@@ -29,7 +29,7 @@
 
 ***
 
-| Name | completeHabitEvent|
+| Use Case Name | completeHabitEvent|
 |---|---|
 | **Actors** | User(primary)|
 | **Goal** | User checks information of the habit and completes it|
