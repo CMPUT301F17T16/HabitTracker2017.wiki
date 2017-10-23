@@ -4,7 +4,6 @@ HabitTracker2017 is an android application which allows the users to create and 
 
 ### Requirements Specification
 * [**Use Cases**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases)
-    * [**Habits**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Habits)
     * [**Habit Events**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Habit-Events)
     * [**Profile**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Profile)
     * [**Habit History**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Habit-History)
