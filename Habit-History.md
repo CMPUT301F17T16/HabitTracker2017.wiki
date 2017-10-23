@@ -1,5 +1,4 @@
 # Habit History
-## Use Case 4
 | Name | searchMyHistory|
 |---|---|
 | **Actors** | User(primary)|
@@ -16,7 +15,8 @@
 | 2.1.1 | System errors and asks for search terms |
 | **User Stories addressed**|US 04.03.01|
 
-## Use Case 6
+***
+
 | Name | viewHabitHistory |
 |---|---|
 | **Actors** | User(primary) |
@@ -32,7 +32,8 @@
 | 2.1.1 | System shows an empty screen with light text “no habit events to display” |
 | **User Stories addressed**|US 04.01.01|
 
-## Use Case 12
+***
+
 | Name |FilterHabitType|
 |---|---|
 | **Actors** | User(primary) |
