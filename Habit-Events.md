@@ -1,8 +1,7 @@
 # Habit Events
 ## Use Case 5
-| User Stories Addressed |US 02.04.01, US 02.05.01, US 02.06.01|
+| Name | viewHabitEvent |
 |---|---|
-| **Name** | viewHabitEvent |
 | **Actors** | User(primary)|
 | **Goal** | User checks the status and information of a habit that has passed|
 | **Triggers** | User selects the habit from the habit history list|
@@ -25,11 +24,12 @@
 | 7.1.1 | Location field left empty and other details take up the space|
 | 8.1 | User chooses to delete the habit event|
 | 8.1.1 | System does not display the habit in list and deletes all data in that event|
+| **User Stories Addressed** |US 02.04.01, US 02.05.01, US 02.06.01|
+
 
 ## Use Case 8
-| User Stories Addressed |US 02.01.01, US 02.02.01, US 02.03.01, US 02.07.01|
+| Name | completeHabitEvent|
 |---|---|
-| **Name** | completeHabitEvent|
 | **Actors** | User(primary)|
 | **Goal** | User checks information of the habit and completes it|
 | **Triggers** | User selects the habit from today's habits list|
@@ -52,4 +52,5 @@
 | 5.1.1 | System does not complete posting and prompts user to input a comment|
 | 5.2 | User comments more than 20 characters|
 | 5.2.1 | System restrict user input beyond allowed length|
+| **User Stories Addressed** |US 02.01.01, US 02.02.01, US 02.03.01, US 02.07.01|
 
