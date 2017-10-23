@@ -16,7 +16,8 @@
 | 2.1.1 | System shows an empty screen, light text “no friends to show activity of”|
 | 3.1 | Users friends have no habits   |
 | 3.1.1 | System shows list of friends but habits field under friends are empty, light text “no habits to show”|
-| **User stories addressed**|US 05.01.01, US 05.03.01|
+| **User stories addressed**|US 05.01.01|
+|| US 05.03.01|
 
 # Use Case 10
 | Name | manageFriends |
