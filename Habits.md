@@ -23,7 +23,9 @@
 | 6.1 | User leaves name, start date, schedule, reason empty|
 | 6.1.1 | System does not create the habit and displays an error message|
 | 6.1.2 | System returns to 2|
-| **User Stories Addressed** |US 01.01.01, US 01.02.01, US 01.06.01|
+| **User Stories Addressed** |US 01.01.01|
+|| US 01.02.01|
+|| US 01.06.01|
 
 
 ## Use Case 2
@@ -50,7 +52,10 @@
 | 3.3.1  |System restrict user input beyond allowed length|
 | 6.1  | User selects delete in view   |
 | 6.1.1 | System does not display the habit in list and deletes all data in that habit|
-| **User Stories Addressed** |US 01.03.01, US 01.04.01, US 01.05.01, US 01.08.01|
+| **User Stories Addressed** |US 01.03.01|
+|| US 01.04.01|
+|| US 01.05.01| 
+||US 01.08.01|
 
 
 ## Use Case 7
