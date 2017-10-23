@@ -3,7 +3,7 @@
 
 ***
 
-|Name |MyHabitEventMap|
+|Use Case Name |MyHabitEventMap|
 |---|---|
 | **Actors** | User(primary)|
 | **Goal** |Display user's habit events on the map|
@@ -27,7 +27,7 @@
 
 ***
 
-|Name |FolloweeHabitEventMap|
+|Use Case Name |FolloweeHabitEventMap|
 |---|---|
 | **Actors** | User(primary)|
 | **Goal** |Display followee's habit events on the map|
