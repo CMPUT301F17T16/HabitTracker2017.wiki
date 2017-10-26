@@ -2,6 +2,7 @@
 ### Requirements and Release Plan
 * [**Requirements and Specifications**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Requirements-and-Specifications)
 * [**Release Plan**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Release-Plan)
+* [**UML**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/UML-Diagram)
 ### [**Use Cases**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Use-Cases)
 * [**Geolocation and Maps**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Geolocation-and-Maps)
 * [**Habits**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Habits)
