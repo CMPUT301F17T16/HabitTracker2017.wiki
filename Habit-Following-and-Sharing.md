@@ -15,7 +15,7 @@
 | 2.1.1 | System shows an empty screen, light text “no friends to show activity of”|
 | 3.1 | Users friends have no habits   |
 | 3.1.1 | System shows list of friends but habits field under friends are empty, light text “no habits to show”|
-| **User stories addressed**|US 05.01.01|
+| **Related Artifacts**|US 05.01.01|
 || US 05.03.01|
 
 ***
@@ -38,4 +38,4 @@
 | 2.1.1 | System shows empty list, light text “no friend requests” |
 | 4.1 | User leaves username blank|
 | 4.1.1 | System does not search up any user and adds no one.Displays text “to add user, input a username”|
-| **User stories addressed**|US 05.02.01|
+| **Related Artifacts**|US 05.02.01|
