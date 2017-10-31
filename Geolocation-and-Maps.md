@@ -22,7 +22,7 @@
 | 2.1.1 | System reminds user to turn on GPS locating|
 | 2.2|There is no habit event to show|
 | 2.2.1|System shows only the map centered to you without any pins|
-| **User stories addressed**|US 06.02.01|
+| **Related Artifacts**|US 06.02.01|
 | |US 06.04.01|
 
 ***
@@ -45,5 +45,5 @@
 | 2.2.1 | System reminds user to turn on GPS locating|
 | 2.3|There is no followee's recent habit event to show|
 | 2.3.1|System shows only the map centered to you without any pins|
-| **User stories addressed**|US 06.03.01|
+| **Related Artifacts**|US 06.03.01|
 | |US 06.04.01|
