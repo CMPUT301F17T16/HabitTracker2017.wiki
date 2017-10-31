@@ -13,7 +13,7 @@
 | **Exceptions** ||
 | 2.1 | User leaves search field empty |
 | 2.1.1 | System errors and asks for search terms |
-| **User Stories addressed**|US 04.03.01|
+| **Related Artifacts**|US 04.03.01|
 
 ***
 
@@ -30,7 +30,7 @@
 | **Exceptions**| |
 | 2.1 | No habits to display |
 | 2.1.1 | System shows an empty screen with light text “no habit events to display” |
-| **User Stories addressed**|US 04.01.01|
+| **Related Artifacts**|US 04.01.01|
 
 ***
 
@@ -48,5 +48,5 @@
 | **Exceptions**| |
 | 2.1 | User did not choose any filter options|
 | 2.1.1 |System shows error message and prompts user to do some action|
-| **User Stories addressed**|US 04.02.01|
+| **Related Artifacts**|US 04.02.01|
 
