@@ -13,4 +13,4 @@
 | **Exceptions**||
 | 3.1|User unable to login to the app|
 | 3.1.1|System shows wrong user ID and prompts user to try again|
-| **User Story Addressed**|US 03.01.01|
+| **Related Artifacts**|US 03.01.01|
