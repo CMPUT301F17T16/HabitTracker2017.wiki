@@ -16,4 +16,4 @@
 | 2.1.1|System shows error message unable to save|
 | 4.1|System unable to synchronize the changes|
 | 4.1.1|System shows synchronize failed|
-| **User Story Addressed**|US 07.01.01|
+| **Related Artifacts**|US 07.01.01|
