@@ -17,4 +17,5 @@
 ### Information
 * [**Feedback**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/TA's-feedback-for-part-2)
 * [**Glossary**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Glossary)
+* [**Third Party Licenses**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Third-Party-Licences)
 * [**License**](https://github.com/CMPUT301F17T16/HabitTracker2017/blob/master/LICENSE)
