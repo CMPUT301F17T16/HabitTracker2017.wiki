@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F17T16/HabitTracker2017/blob/master/doc/HabitTracker%20UML%20Diagrams%20-%20Version%201.png)
+![](https://github.com/CMPUT301F17T16/HabitTracker2017/blob/master/doc/HabitTracker%20UML%20Diagrams%20-%20Version%202.png)
