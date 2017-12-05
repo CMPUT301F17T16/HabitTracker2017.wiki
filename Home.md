@@ -17,3 +17,6 @@ HabitTracker2017 is an android application which allows the users to create and 
 * [**Glossary**](https://github.com/CMPUT301F17T16/HabitTracker2017/wiki/Glossary)
 * [**License**](https://github.com/CMPUT301F17T16/HabitTracker2017/blob/master/LICENSE)
 * [**Trello Board**](https://trello.com/b/dInV7Xmg/cmput-301-habittracker)
+
+### Promotional Video
+* A promotional video for HabitTracker2017 can be found [here](https://www.youtube.com/watch?v=32f8zIlZr5E&feature=youtu.be)
