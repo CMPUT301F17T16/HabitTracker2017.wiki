@@ -19,4 +19,4 @@ HabitTracker2017 is an android application which allows the users to create and 
 * [**Trello Board**](https://trello.com/b/dInV7Xmg/cmput-301-habittracker)
 
 ### Promotional Video
-* A promotional video for HabitTracker2017 can be found [here](https://www.youtube.com/watch?v=32f8zIlZr5E&feature=youtu.be)
+* [HabitTracker2017 Promo](https://www.youtube.com/watch?v=32f8zIlZr5E&feature=youtu.be)
