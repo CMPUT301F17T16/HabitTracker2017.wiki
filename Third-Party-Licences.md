@@ -27,3 +27,8 @@ Special thanks to danielgindi, mikegr, tony and jitpack.io for their contributio
 
 This product includes software developed by
 Joda.org (http://www.joda.org/).
+
+## Robotium
+[Robotium](https://github.com/RobotiumTech/robotium) is used to perform User Interface intent tests.
+Robotium is under the Apache 2.0 License.
+http://www.apache.org/licenses/
